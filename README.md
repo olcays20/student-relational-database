@@ -1,20 +1,20 @@
-# 🎓 Student Grade Management System
+#  Student Grade Management System
 
 A simple, relational database management system built with **Python** and **SQLite**. This CLI (Command Line Interface) application allows users to manage student records, assign grades, and calculate averages efficiently.
 
-## 🚀 Key Features
+##  Key Features
 
 * **Student Registration:** Add new students with auto-incremented IDs.
 * **Grade Assignment:** Assign grades to students using their unique ID (Foreign Key validation included).
 * **Data Visualization:** View a comprehensive list of all students and their grades using SQL **LEFT JOIN** (shows students even without grades).
 * **Performance Analysis:** Calculate and display the grade point average (GPA) for each student.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * **Python 3.x:** Core logic and interface.
 * **SQLite3:** Relational database for persistent data storage.
 
-## 💻 How to Run
+##  How to Run
 
 1.  **Clone the repository:**
     ```bash
@@ -31,7 +31,7 @@ A simple, relational database management system built with **Python** and **SQLi
     python app.py
     ```
 
-## 📂 Database Structure
+##  Database Structure
 
 The project uses two main tables with a one-to-many relationship:
 * **Students:** `id` (PK), `name`, `age`
